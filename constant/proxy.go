@@ -16,6 +16,7 @@ const (
 	TypeVMess              = "vmess"
 	TypeTrojan             = "trojan"
 	TypeNaive              = "naive"
+	TypeTsubasa 		   = "tsubasa"
 	TypeWireGuard          = "wireguard"
 	TypeHysteria           = "hysteria"
 	TypeTor                = "tor"
